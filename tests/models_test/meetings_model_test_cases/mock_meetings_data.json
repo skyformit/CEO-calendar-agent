@@ -1,0 +1,173 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "Board Meeting",
+    "subject": "Board Meeting",
+    "organizer": "chairman@company.com",
+    "start_time": "2026-06-15T10:00:00",
+    "end_time": "2026-06-15T11:00:00",
+    "meeting_type": "BOARD"
+  },
+
+  {
+    "test_case": "TC-002",
+    "description": "Leadership Meeting",
+    "subject": "Leadership Review",
+    "organizer": "coo@company.com",
+    "start_time": "2026-06-15T11:00:00",
+    "end_time": "2026-06-15T12:00:00",
+    "meeting_type": "LEADERSHIP"
+  },
+
+  {
+    "test_case": "TC-003",
+    "description": "Customer Meeting",
+    "subject": "Strategic Customer Meeting",
+    "organizer": "sales@company.com",
+    "external_attendees": [
+      "customer@abc.com"
+    ],
+    "start_time": "2026-06-15T14:00:00",
+    "end_time": "2026-06-15T15:00:00",
+    "meeting_type": "CUSTOMER"
+  },
+
+  {
+    "test_case": "TC-004",
+    "description": "Vendor Meeting",
+    "subject": "Vendor Demo",
+    "organizer": "vendor@abc.com",
+    "external_attendees": [
+      "vendor@abc.com"
+    ],
+    "start_time": "2026-06-15T10:30:00",
+    "end_time": "2026-06-15T11:30:00",
+    "meeting_type": "VENDOR",
+    "has_conflict": true
+  },
+
+  {
+    "test_case": "TC-005",
+    "description": "Internal Meeting",
+    "subject": "Internal Project Review",
+    "organizer": "pm@company.com",
+    "start_time": "2026-06-15T15:00:00",
+    "end_time": "2026-06-15T16:00:00",
+    "meeting_type": "INTERNAL"
+  },
+
+  {
+    "test_case": "TC-006",
+    "description": "Protected Meeting",
+    "subject": "Executive Committee",
+    "organizer": "ceo@company.com",
+    "start_time": "2026-06-16T09:00:00",
+    "end_time": "2026-06-16T10:00:00",
+    "is_protected": true
+  },
+
+  {
+    "test_case": "TC-007",
+    "description": "Recurring Meeting",
+    "subject": "Weekly Leadership Call",
+    "organizer": "coo@company.com",
+    "start_time": "2026-06-16T10:00:00",
+    "end_time": "2026-06-16T11:00:00",
+    "is_recurring": true,
+    "recurrence_pattern": "Weekly"
+  },
+
+  {
+    "test_case": "TC-008",
+    "description": "Teams Meeting",
+    "subject": "Remote Review",
+    "organizer": "manager@company.com",
+    "start_time": "2026-06-16T11:00:00",
+    "end_time": "2026-06-16T12:00:00",
+    "meeting_link": "https://teams.microsoft.com"
+  },
+
+  {
+    "test_case": "TC-009",
+    "description": "Valid Priority Score",
+    "subject": "Priority Meeting",
+    "organizer": "ceo@company.com",
+    "start_time": "2026-06-16T13:00:00",
+    "end_time": "2026-06-16T14:00:00",
+    "priority_score": 95
+  },
+
+  {
+    "test_case": "TC-016",
+    "description": "CEO Mandatory Meeting",
+    "subject": "Investor Review",
+    "organizer": "chairman@company.com",
+    "start_time": "2026-06-16T14:00:00",
+    "end_time": "2026-06-16T15:00:00",
+    "requires_ceo": true
+  },
+
+  {
+    "test_case": "TC-017",
+    "description": "Full Production Scenario",
+    "event_id": "EVT017",
+    "subject": "Quarterly Business Review",
+    "organizer": "chairman@company.com",
+    "organizer_name": "Board Chairman",
+    "attendees": [
+      "ceo@company.com",
+      "cfo@company.com"
+    ],
+    "external_attendees": [
+      "advisor@consulting.com"
+    ],
+    "start_time": "2026-06-17T09:00:00",
+    "end_time": "2026-06-17T11:00:00",
+    "location": "Board Room",
+    "meeting_link": "https://teams.microsoft.com",
+    "body_preview": "Quarterly business review.",
+    "meeting_type": "BOARD",
+    "importance": "High",
+    "is_recurring": true,
+    "recurrence_pattern": "Quarterly",
+    "priority_score": 100,
+    "is_protected": true,
+    "requires_ceo": true
+  },
+
+  {
+    "test_case": "TC-018",
+    "description": "Board Meeting Scenario",
+    "subject": "Board Governance Meeting",
+    "organizer": "chairman@company.com",
+    "start_time": "2026-06-17T12:00:00",
+    "end_time": "2026-06-17T13:00:00",
+    "meeting_type": "BOARD",
+    "importance": "High",
+    "is_protected": true
+  },
+
+  {
+    "test_case": "TC-019",
+    "description": "Vendor Meeting Scenario",
+    "subject": "Technology Vendor Review",
+    "organizer": "vendor@abc.com",
+    "external_attendees": [
+      "vendor@abc.com"
+    ],
+    "start_time": "2026-06-17T14:00:00",
+    "end_time": "2026-06-17T15:00:00",
+    "meeting_type": "VENDOR",
+    "importance": "Normal"
+  },
+
+  {
+    "test_case": "TC-020",
+    "description": "Daily Briefing Compatibility",
+    "subject": "Daily Calendar Briefing Test",
+    "organizer": "system@company.com",
+    "start_time": "2026-06-17T16:00:00",
+    "end_time": "2026-06-17T16:30:00",
+    "meeting_type": "INTERNAL"
+  }
+]

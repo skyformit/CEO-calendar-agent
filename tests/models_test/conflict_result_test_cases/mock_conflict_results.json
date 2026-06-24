@@ -1,0 +1,27 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "No Conflict",
+    "has_conflict": false,
+    "primary_meeting_id": "EVT001",
+    "overlap_minutes": 0
+  },
+  {
+    "test_case": "TC-002",
+    "description": "Conflict Detected",
+    "has_conflict": true,
+    "primary_meeting_id": "EVT001",
+    "conflicting_meeting_id": "EVT002",
+    "overlap_minutes": 30,
+    "conflict_reason": "Overlap with Board Meeting"
+  },
+  {
+    "test_case": "TC-015",
+    "description": "Full Production Scenario",
+    "has_conflict": true,
+    "primary_meeting_id": "EVT100",
+    "conflicting_meeting_id": "EVT200",
+    "overlap_minutes": 60,
+    "conflict_reason": "Protected Board Meeting Conflict"
+  }
+]

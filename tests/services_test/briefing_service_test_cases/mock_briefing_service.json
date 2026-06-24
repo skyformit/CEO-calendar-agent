@@ -1,0 +1,56 @@
+[
+  {
+    "test_case": "TC-001",
+    "meeting_count": 0,
+    "accepted": 0,
+    "tentative": 0,
+    "declined": 0,
+    "review": 0,
+    "conflicts": 0
+  },
+  {
+    "test_case": "TC-002",
+    "meeting_count": 1,
+    "accepted": 1,
+    "tentative": 0,
+    "declined": 0,
+    "review": 0,
+    "conflicts": 0
+  },
+  {
+    "test_case": "TC-003",
+    "meeting_count": 1,
+    "accepted": 0,
+    "tentative": 1,
+    "declined": 0,
+    "review": 0,
+    "conflicts": 0
+  },
+  {
+    "test_case": "TC-004",
+    "meeting_count": 1,
+    "accepted": 0,
+    "tentative": 0,
+    "declined": 1,
+    "review": 0,
+    "conflicts": 0
+  },
+  {
+    "test_case": "TC-005",
+    "meeting_count": 1,
+    "accepted": 0,
+    "tentative": 0,
+    "declined": 0,
+    "review": 1,
+    "conflicts": 0
+  },
+  {
+    "test_case": "TC-025",
+    "meeting_count": 10,
+    "accepted": 5,
+    "tentative": 2,
+    "declined": 2,
+    "review": 1,
+    "conflicts": 2
+  }
+]

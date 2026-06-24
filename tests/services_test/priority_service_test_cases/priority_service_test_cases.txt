@@ -1,0 +1,30 @@
+PRIORITY SERVICE TEST CASES
+
+TC-001 Board Meeting
+TC-002 Leadership Meeting
+TC-003 Customer Meeting
+TC-004 Vendor Meeting
+TC-005 Internal Meeting
+
+TC-006 CEO Required
+TC-007 Protected Meeting
+TC-008 Recurring Meeting
+TC-009 External Attendees
+TC-010 Conflict Penalty
+
+TC-011 Protected Board Meeting
+TC-012 Full Production Scenario
+
+Expected Coverage
+
+✓ Meeting Type Weights
+✓ CEO Required Weight
+✓ Protected Weight
+✓ Recurring Weight
+✓ External Attendee Weight
+✓ Conflict Penalty
+
+✓ Priority Levels
+✓ Recommended Actions
+✓ Score Boundaries
+✓ Production Scenario

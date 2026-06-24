@@ -1,0 +1,22 @@
+{
+  "meeting_summary": "Discussed Q3 budget and final approvals.",
+  "board_meeting_summary": "Board of Directors reviewed Q2 performance and approved Q3 strategy.",
+  "vendor_meeting_summary": "Vendor presented new pricing models for IT equipment.",
+  "ai_strategy_meeting": "Reviewed AI implementation roadmap and identified key blockers.",
+  "construction_review_meeting": "Construction timeline extended by 2 weeks due to supply chain issues.",
+  "funding_discussion": "Series B funding discussion with lead investors.",
+  "daily_briefing": "You have 3 meetings today including a critical Board meeting. Prepare Q2 reports.",
+  "empty_briefing": "No meetings scheduled for today.",
+  "high_priority_analysis": "{\"score\": 95, \"reason\": \"Board meeting requires CEO presence.\", \"priority\": \"HIGH\"}",
+  "medium_priority_analysis": "{\"score\": 50, \"reason\": \"Standard 1:1, can be rescheduled if needed.\", \"priority\": \"MEDIUM\"}",
+  "low_priority_analysis": "{\"score\": 20, \"reason\": \"Optional vendor webinar.\", \"priority\": \"LOW\"}",
+  "conflict_explanation": "The Board meeting is significantly more critical than the internal sync.",
+  "rejection_email": "Thank you for the invitation, but I am unable to attend due to a prior commitment.",
+  "invitation_analysis": "{\"meeting_type\": \"Strategy\", \"strategic_topics\": [\"AI\", \"Funding\"], \"priority\": \"HIGH\", \"summary\": \"AI funding strategy alignment.\"}",
+  "structured_json_response": "{\"status\": \"success\", \"data\": \"mock data\"}",
+  "invalid_json_response": "This is just plain text, not JSON.",
+  "authentication_failure": "Error: Invalid API Key",
+  "rate_limit_error": "Error: 429 Too Many Requests",
+  "timeout_error": "Error: Request timed out",
+  "server_error": "Error: 500 Internal Server Error"
+}

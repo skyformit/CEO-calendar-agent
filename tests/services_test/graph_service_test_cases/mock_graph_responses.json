@@ -1,0 +1,17 @@
+{
+  "accept_response_payload": {
+    "comment": "I will attend this meeting.",
+    "sendResponse": true
+  },
+  "decline_response_payload": {
+    "comment": "I have a conflict.",
+    "sendResponse": true
+  },
+  "health_check_payload": {
+    "displayName": "System Health User",
+    "mail": "health@company.com",
+    "id": "health-0000"
+  },
+  "empty_response": {},
+  "success_response": {"status": "success"}
+}

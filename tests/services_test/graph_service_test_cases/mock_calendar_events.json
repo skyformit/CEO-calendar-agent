@@ -1,0 +1,80 @@
+{
+  "single_event": {"id": "EVT001", "subject": "Board Meeting"},
+  "today_events": {
+    "value": [
+      {"id": "EVT001", "subject": "Board Meeting"}
+    ]
+  },
+  "empty_calendar_day": {
+    "value": []
+  },
+  "today_events_empty": {
+    "value": []
+  },
+  "multiple_calendar_events": {
+    "value": [
+      {"id": "EVT001", "subject": "Board Meeting", "start": {"dateTime": "2026-06-15T09:00:00Z"}},
+      {"id": "EVT002", "subject": "Team Sync", "start": {"dateTime": "2026-06-15T11:00:00Z"}},
+      {"id": "EVT003", "subject": "Lunch", "start": {"dateTime": "2026-06-15T12:00:00Z"}}
+    ]
+  },
+  "board_meeting": {
+    "id": "EVT001", 
+    "subject": "Board of Directors Q2",
+    "attendees": [{"emailAddress": {"address": "chairman@company.com"}}],
+    "location": {"displayName": "Executive Boardroom"}
+  },
+  "teams_meeting": {
+    "id": "EVT004",
+    "subject": "All Hands",
+    "isOnlineMeeting": true,
+    "onlineMeeting": {"joinUrl": "https://teams.microsoft.com/l/meetup-join/1234"}
+  },
+  "cancelled_meeting": {
+    "id": "EVT005",
+    "subject": "Cancelled: 1:1",
+    "isCancelled": true
+  },
+  "draft_meeting": {
+    "id": "EVT006",
+    "subject": "Planning session",
+    "isDraft": true
+  },
+  "recurring_meeting": {
+    "id": "EVT007",
+    "subject": "Weekly Sync",
+    "type": "occurrence"
+  },
+  "event_with_location": {
+    "id": "EVT008",
+    "subject": "Offsite",
+    "location": {"displayName": "Hotel Conference Room A"}
+  },
+  "event_without_location": {
+    "id": "EVT009",
+    "subject": "Quick Call"
+  },
+  "event_with_joinUrl": {
+    "id": "EVT010",
+    "subject": "Client Pitch",
+    "isOnlineMeeting": true,
+    "onlineMeeting": {"joinUrl": "https://teams.microsoft.com/l/meetup-join/4567"}
+  },
+  "event_with_onlineMeetingUrl": {
+    "id": "EVT011",
+    "subject": "Vendor Review",
+    "isOnlineMeeting": true,
+    "onlineMeetingUrl": "https://teams.microsoft.com/l/meetup-join/8901"
+  },
+  "event_update": {
+    "id": "EVT001", 
+    "subject": "Updated Meeting Subject",
+    "location": {"displayName": "New Room"}
+  },
+  "event_create": {
+    "id": "EVT012", 
+    "subject": "Newly Created Meeting",
+    "start": {"dateTime": "2026-06-20T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-20T11:00:00Z", "timeZone": "UTC"}
+  }
+}

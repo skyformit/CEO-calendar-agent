@@ -1,0 +1,95 @@
+{
+  "meeting_accepted": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "org@test.com",
+    "timestamp": "2026-06-15T10:00:00"
+  },
+  "meeting_rejected": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "org@test.com",
+    "timestamp": "2026-06-15T10:00:00"
+  },
+  "board_meeting_confirmation": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "vendor_meeting_confirmation": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "conflict_alert": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "high_priority_conflict": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "daily_briefing": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "empty_briefing": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "executive_notification": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "ceo@company.com"
+  },
+  "external_organizer": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "vendor@external.com"
+  },
+  "internal_organizer": {
+    "success": true,
+    "notification_type": "Email",
+    "recipient": "vp@company.com"
+  },
+  "invalid_recipient": {
+    "success": false,
+    "error": "Invalid recipient email address."
+  },
+  "authentication_failure": {
+    "success": false,
+    "error": "Authentication failed"
+  },
+  "timeout": {
+    "success": false,
+    "error": "Timeout"
+  },
+  "retry_success": {
+    "success": true,
+    "notification_type": "Email"
+  },
+  "graph_failure": {
+    "success": false,
+    "error": "Graph API Error 500"
+  },
+  "teams_placeholder": {
+    "error": "NotImplementedError"
+  },
+  "email_payload": {
+    "to": "ceo@company.com",
+    "subject": "Test",
+    "body": "Hello",
+    "is_html": true
+  },
+  "notification_audit_record": {
+    "type": "audit"
+  },
+  "delivery_success_response": {
+    "success": true,
+    "message_id": "sent_via_graph"
+  }
+}

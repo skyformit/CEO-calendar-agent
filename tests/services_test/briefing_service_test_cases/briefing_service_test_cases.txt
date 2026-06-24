@@ -1,0 +1,45 @@
+```text
+================================================================================
+BRIEFING SERVICE TEST CASES
+================================================================================
+
+TC-001  Empty Calendar
+TC-002  Single Accepted Meeting
+TC-003  Single Tentative Meeting
+TC-004  Single Declined Meeting
+TC-005  Single Review Meeting
+
+TC-006  Multiple Accepted Meetings
+TC-007  Mixed Decisions
+TC-008  One Conflict
+TC-009  Multiple Conflicts
+TC-010  Tentative Recommendation
+
+TC-011  Review Recommendation
+TC-012  Conflict Recommendation
+TC-013  Conflict + Review
+TC-014  Conflict + Tentative
+TC-015  No Recommendations Required
+
+TC-016  Board Meeting Day
+TC-017  Leadership Day
+TC-018  Customer Meetings
+TC-019  Vendor Meetings
+TC-020  Internal Meetings
+
+TC-021  Large Calendar
+TC-022  No Responses
+TC-023  No Conflicts
+TC-024  Multiple Recommendations
+TC-025  Full Production Scenario
+
+================================================================================
+Expected Validation
+================================================================================
+
+Briefing Generated
+Summary Generated
+Recommendations Generated
+Meeting Count Correct
+Conflict Count Correct
+```

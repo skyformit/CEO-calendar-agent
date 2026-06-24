@@ -1,0 +1,138 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "Valid Briefing Creation",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 5,
+    "conflict_count": 1,
+    "summary": "Five meetings scheduled today."
+  },
+
+  {
+    "test_case": "TC-002",
+    "description": "Empty Briefing",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 0,
+    "conflict_count": 0,
+    "summary": "No meetings scheduled."
+  },
+
+  {
+    "test_case": "TC-003",
+    "description": "Single Meeting Briefing",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 1,
+    "conflict_count": 0
+  },
+
+  {
+    "test_case": "TC-004",
+    "description": "Multiple Meeting Briefing",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 10,
+    "conflict_count": 0
+  },
+
+  {
+    "test_case": "TC-005",
+    "description": "Conflict Count Validation",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 8,
+    "conflict_count": 2
+  },
+
+  {
+    "test_case": "TC-006",
+    "description": "Generated Timestamp",
+    "briefing_date": "2026-06-15"
+  },
+
+  {
+    "test_case": "TC-007",
+    "description": "Default Status",
+    "briefing_date": "2026-06-15"
+  },
+
+  {
+    "test_case": "TC-008",
+    "description": "Custom Status",
+    "briefing_date": "2026-06-15",
+    "briefing_status": "Sent"
+  },
+
+  {
+    "test_case": "TC-009",
+    "description": "Executive Summary",
+    "briefing_date": "2026-06-15",
+    "summary": "CEO has five strategic meetings today."
+  },
+
+  {
+    "test_case": "TC-010",
+    "description": "Recommendations",
+    "briefing_date": "2026-06-15",
+    "recommendations": [
+      "Prepare for board review",
+      "Review customer briefing",
+      "Resolve schedule conflict"
+    ]
+  },
+
+  {
+    "test_case": "TC-011",
+    "description": "Protected Meetings",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 5
+  },
+
+  {
+    "test_case": "TC-012",
+    "description": "Recurring Meetings",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 3
+  },
+
+  {
+    "test_case": "TC-013",
+    "description": "High Priority Meetings",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 4
+  },
+
+  {
+    "test_case": "TC-014",
+    "description": "CEO Mandatory Meetings",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 2
+  },
+
+  {
+    "test_case": "TC-018",
+    "description": "Large Calendar Day",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 25,
+    "conflict_count": 3
+  },
+
+  {
+    "test_case": "TC-019",
+    "description": "Daily Briefing Agent Compatibility",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 6,
+    "conflict_count": 1
+  },
+
+  {
+    "test_case": "TC-020",
+    "description": "Full Production Scenario",
+    "briefing_date": "2026-06-15",
+    "total_meetings": 10,
+    "conflict_count": 2,
+    "briefing_status": "Generated",
+    "summary": "Ten meetings scheduled today.",
+    "recommendations": [
+      "Review board pack",
+      "Prepare investor update"
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+
+[
+  {
+    "test_case": "TC-001",
+    "description": "Board Meeting",
+    "meeting_type": "BOARD"
+  },
+  {
+    "test_case": "TC-002",
+    "description": "Leadership Meeting",
+    "meeting_type": "LEADERSHIP"
+  },
+  {
+    "test_case": "TC-003",
+    "description": "Customer Meeting",
+    "meeting_type": "CUSTOMER"
+  },
+  {
+    "test_case": "TC-004",
+    "description": "Vendor Meeting",
+    "meeting_type": "VENDOR"
+  },
+  {
+    "test_case": "TC-005",
+    "description": "Internal Meeting",
+    "meeting_type": "INTERNAL"
+  },
+  {
+    "test_case": "TC-006",
+    "description": "CEO Required",
+    "meeting_type": "CUSTOMER",
+    "requires_ceo": true
+  },
+  {
+    "test_case": "TC-007",
+    "description": "Protected Meeting",
+    "meeting_type": "BOARD",
+    "is_protected": true
+  },
+  {
+    "test_case": "TC-008",
+    "description": "Recurring Meeting",
+    "meeting_type": "LEADERSHIP",
+    "is_recurring": true
+  },
+ {
+  "test_case": "TC-009",
+  "description": "External Attendees",
+  "meeting_type": "CUSTOMER",
+  "external_attendees": [
+    "customer@company.com"
+  ]
+},
+  {
+    "test_case": "TC-010",
+    "description": "Conflict Penalty",
+    "meeting_type": "CUSTOMER",
+    "has_conflict": true
+  },
+  {
+    "test_case": "TC-011",
+    "description": "Protected Board Meeting",
+    "meeting_type": "BOARD",
+    "requires_ceo": true,
+    "is_protected": true
+  },
+  {
+  "test_case": "TC-012",
+  "description": "Full Production Scenario",
+  "meeting_type": "BOARD",
+  "requires_ceo": true,
+  "is_protected": true,
+  "is_recurring": true,
+  "external_attendees": [
+    "customer@company.com",
+    "partner@vendor.com"
+  ]
+}
+]

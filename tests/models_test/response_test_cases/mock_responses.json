@@ -1,0 +1,199 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "Valid Response",
+    "response_id": "RESP001",
+    "invitation_id": "INV001",
+    "meeting_id": "EVT001",
+    "action": "Accept",
+    "decision_reason": "Board meeting"
+  },
+
+  {
+    "test_case": "TC-002",
+    "description": "Accept Action",
+    "response_id": "RESP002",
+    "invitation_id": "INV002",
+    "meeting_id": "EVT002",
+    "action": "Accept",
+    "decision_reason": "High priority"
+  },
+
+  {
+    "test_case": "TC-003",
+    "description": "Decline Action",
+    "response_id": "RESP003",
+    "invitation_id": "INV003",
+    "meeting_id": "EVT003",
+    "action": "Decline",
+    "decision_reason": "Low priority vendor meeting"
+  },
+
+  {
+    "test_case": "TC-004",
+    "description": "Tentative Action",
+    "response_id": "RESP004",
+    "invitation_id": "INV004",
+    "meeting_id": "EVT004",
+    "action": "Tentative",
+    "decision_reason": "Requires review"
+  },
+
+  {
+    "test_case": "TC-005",
+    "description": "Review Action",
+    "response_id": "RESP005",
+    "invitation_id": "INV005",
+    "meeting_id": "EVT005",
+    "action": "Review",
+    "decision_reason": "Conflict detected"
+  },
+
+  {
+    "test_case": "TC-007",
+    "description": "Confidence Score",
+    "response_id": "RESP007",
+    "invitation_id": "INV007",
+    "meeting_id": "EVT007",
+    "action": "Accept",
+    "decision_reason": "Board meeting",
+    "confidence_score": 0.98
+  },
+
+  {
+    "test_case": "TC-008",
+    "description": "Response Message",
+    "response_id": "RESP008",
+    "invitation_id": "INV008",
+    "meeting_id": "EVT008",
+    "action": "Accept",
+    "decision_reason": "Customer meeting",
+    "response_message": "Accepted automatically by scheduling agent."
+  },
+
+  {
+    "test_case": "TC-010",
+    "description": "Sent Status",
+    "response_id": "RESP010",
+    "invitation_id": "INV010",
+    "meeting_id": "EVT010",
+    "action": "Accept",
+    "decision_reason": "Leadership meeting",
+    "status": "Sent"
+  },
+
+  {
+    "test_case": "TC-011",
+    "description": "Failed Status",
+    "response_id": "RESP011",
+    "invitation_id": "INV011",
+    "meeting_id": "EVT011",
+    "action": "Accept",
+    "decision_reason": "Board meeting",
+    "status": "Failed",
+    "error_message": "Microsoft Graph API unavailable"
+  },
+
+  {
+    "test_case": "TC-013",
+    "description": "Graph Request ID",
+    "response_id": "RESP013",
+    "invitation_id": "INV013",
+    "meeting_id": "EVT013",
+    "action": "Accept",
+    "decision_reason": "Board meeting",
+    "graph_request_id": "GRAPH123456"
+  },
+
+  {
+    "test_case": "TC-015",
+    "description": "Human Override",
+    "response_id": "RESP015",
+    "invitation_id": "INV015",
+    "meeting_id": "EVT015",
+    "action": "Accept",
+    "decision_reason": "CEO requested attendance",
+    "overridden": true
+  },
+
+  {
+    "test_case": "TC-016",
+    "description": "Override Reason",
+    "response_id": "RESP016",
+    "invitation_id": "INV016",
+    "meeting_id": "EVT016",
+    "action": "Accept",
+    "decision_reason": "Manual override",
+    "overridden": true,
+    "override_reason": "CEO requested attendance"
+  },
+
+  {
+    "test_case": "TC-017",
+    "description": "Override User",
+    "response_id": "RESP017",
+    "invitation_id": "INV017",
+    "meeting_id": "EVT017",
+    "action": "Accept",
+    "decision_reason": "Manual override",
+    "overridden": true,
+    "overridden_by": "EA"
+  },
+
+  {
+    "test_case": "TC-020",
+    "description": "Decision Engine Version",
+    "response_id": "RESP020",
+    "invitation_id": "INV020",
+    "meeting_id": "EVT020",
+    "action": "Accept",
+    "decision_reason": "Board meeting",
+    "decision_engine_version": "1.0"
+  },
+
+  {
+    "test_case": "TC-025",
+    "description": "Board Meeting Response",
+    "response_id": "RESP025",
+    "invitation_id": "INV025",
+    "meeting_id": "EVT025",
+    "action": "Accept",
+    "decision_reason": "Protected board meeting"
+  },
+
+  {
+    "test_case": "TC-026",
+    "description": "Customer Meeting Response",
+    "response_id": "RESP026",
+    "invitation_id": "INV026",
+    "meeting_id": "EVT026",
+    "action": "Accept",
+    "decision_reason": "Strategic customer meeting"
+  },
+
+  {
+    "test_case": "TC-027",
+    "description": "Vendor Meeting Response",
+    "response_id": "RESP027",
+    "invitation_id": "INV027",
+    "meeting_id": "EVT027",
+    "action": "Decline",
+    "decision_reason": "Low priority vendor meeting"
+  },
+
+  {
+    "test_case": "TC-030",
+    "description": "Full Production Scenario",
+    "response_id": "RESP030",
+    "invitation_id": "INV030",
+    "meeting_id": "EVT030",
+    "action": "Accept",
+    "decision_reason": "Protected board meeting",
+    "confidence_score": 1.0,
+    "response_message": "Accepted automatically.",
+    "status": "Sent",
+    "graph_request_id": "GRAPH999999",
+    "decision_engine_version": "1.0",
+    "generated_by": "DecisionService"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "Protected Meeting",
+    "score": 20,
+    "requires_ceo": false,
+    "is_protected": true,
+    "has_conflict": false,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-002",
+    "description": "Protected Conflict",
+    "score": 20,
+    "requires_ceo": false,
+    "is_protected": true,
+    "has_conflict": true,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-003",
+    "description": "Protected CEO Required",
+    "score": 30,
+    "requires_ceo": true,
+    "is_protected": true,
+    "has_conflict": false,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-004",
+    "description": "Protected Critical",
+    "score": 100,
+    "requires_ceo": false,
+    "is_protected": true,
+    "has_conflict": false,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-005",
+    "description": "CEO Required High",
+    "score": 90,
+    "requires_ceo": true,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-006",
+    "description": "CEO Required Medium",
+    "score": 60,
+    "requires_ceo": true,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Tentative"
+  },
+  {
+    "test_case": "TC-007",
+    "description": "CEO Required Low",
+    "score": 20,
+    "requires_ceo": true,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Tentative"
+  },
+  {
+    "test_case": "TC-008",
+    "description": "CEO Required Conflict",
+    "score": 80,
+    "requires_ceo": true,
+    "is_protected": false,
+    "has_conflict": true,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-009",
+    "description": "Score 0",
+    "score": 0,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Decline"
+  },
+  {
+    "test_case": "TC-010",
+    "description": "Score 25",
+    "score": 25,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Decline"
+  },
+  {
+    "test_case": "TC-011",
+    "description": "Score 49",
+    "score": 49,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Tentative"
+  },
+  {
+    "test_case": "TC-012",
+    "description": "Score 50",
+    "score": 50,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Tentative"
+  },
+  {
+    "test_case": "TC-013",
+    "description": "Score 74",
+    "score": 74,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Tentative"
+  },
+  {
+    "test_case": "TC-014",
+    "description": "Score 75",
+    "score": 75,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Accept"
+  },
+  {
+    "test_case": "TC-015",
+    "description": "Score 100",
+    "score": 100,
+    "requires_ceo": false,
+    "is_protected": false,
+    "has_conflict": false,
+    "expected": "Accept"
+  }
+]

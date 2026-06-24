@@ -1,0 +1,46 @@
+{
+  "ceo_profile": {
+    "displayName": "CEO User",
+    "mail": "ceo@company.com",
+    "jobTitle": "Chief Executive Officer",
+    "department": "Executive",
+    "userPrincipalName": "ceo@company.com",
+    "id": "user-ceo-1234"
+  },
+  "standard_user": {
+    "displayName": "Jane Smith",
+    "mail": "jsmith@company.com",
+    "jobTitle": "Marketing Director",
+    "department": "Marketing",
+    "userPrincipalName": "jsmith@company.com",
+    "id": "user-standard-5678"
+  },
+  "internal_attendee": {
+    "emailAddress": {
+      "name": "Alex Johnson",
+      "address": "ajohnson@company.com"
+    },
+    "type": "required"
+  },
+  "external_attendee": {
+    "emailAddress": {
+      "name": "External Partner",
+      "address": "partner@vendor.com"
+    },
+    "type": "optional"
+  },
+  "list_users": {
+    "value": [
+      {
+        "displayName": "CEO User",
+        "mail": "ceo@company.com",
+        "id": "user-ceo-1234"
+      },
+      {
+        "displayName": "Jane Smith",
+        "mail": "jsmith@company.com",
+        "id": "user-standard-5678"
+      }
+    ]
+  }
+}

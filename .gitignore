@@ -1,0 +1,56 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+local.settings.json
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+reports/
+
+# Azurite
+__blobstorage__/
+__queuestorage__/
+AzuriteConfig
+__azurite_db_*.json
+
+# VS Code
+.vscode/
+
+# Temporary
+*.log
+*.tmp
+*.zip
+
+# Environment
+.env
+local.settings.json
+
+# Coverage
+.coverage
+htmlcov/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Env
+.venv/
+
+# Azurite
+__blobstorage__/
+__queuestorage__/
+__azurite_db_*.json
+AzuriteConfig

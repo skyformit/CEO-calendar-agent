@@ -1,0 +1,135 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "Valid Invitation",
+    "invitation_id": "INV001",
+    "organizer_email": "chairman@company.com",
+    "meeting": {
+      "subject": "Board Meeting",
+      "organizer": "chairman@company.com",
+      "start_time": "2026-06-15T10:00:00",
+      "end_time": "2026-06-15T11:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-002",
+    "description": "Default Values",
+    "invitation_id": "INV002",
+    "organizer_email": "ceo.office@company.com",
+    "meeting": {
+      "subject": "Leadership Review",
+      "organizer": "coo@company.com",
+      "start_time": "2026-06-15T11:00:00",
+      "end_time": "2026-06-15T12:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-003",
+    "description": "Meeting Association",
+    "invitation_id": "INV003",
+    "organizer_email": "sales@company.com",
+    "meeting": {
+      "subject": "Customer Meeting",
+      "organizer": "sales@company.com",
+      "start_time": "2026-06-15T13:00:00",
+      "end_time": "2026-06-15T14:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-004",
+    "description": "Organizer Information",
+    "invitation_id": "INV004",
+    "organizer_email": "vendor@abc.com",
+    "organizer_name": "Vendor Team",
+    "meeting": {
+      "subject": "Vendor Demo",
+      "organizer": "vendor@abc.com",
+      "start_time": "2026-06-15T14:00:00",
+      "end_time": "2026-06-15T15:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-007",
+    "description": "Accepted Status",
+    "invitation_id": "INV007",
+    "organizer_email": "chairman@company.com",
+    "response_status": "Accepted",
+    "meeting": {
+      "subject": "Board Meeting",
+      "organizer": "chairman@company.com",
+      "start_time": "2026-06-16T10:00:00",
+      "end_time": "2026-06-16T11:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-008",
+    "description": "Declined Status",
+    "invitation_id": "INV008",
+    "organizer_email": "vendor@abc.com",
+    "response_status": "Declined",
+    "meeting": {
+      "subject": "Vendor Demo",
+      "organizer": "vendor@abc.com",
+      "start_time": "2026-06-16T11:00:00",
+      "end_time": "2026-06-16T12:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-009",
+    "description": "Tentative Status",
+    "invitation_id": "INV009",
+    "organizer_email": "sales@company.com",
+    "response_status": "Tentative",
+    "meeting": {
+      "subject": "Customer Workshop",
+      "organizer": "sales@company.com",
+      "start_time": "2026-06-16T13:00:00",
+      "end_time": "2026-06-16T14:00:00"
+    }
+  },
+
+  {
+    "test_case": "TC-019",
+    "description": "Full Production Scenario",
+    "invitation_id": "INV019",
+    "organizer_email": "chairman@company.com",
+    "organizer_name": "Board Chairman",
+    "source": "Microsoft Outlook",
+    "response_required": true,
+    "response_status": "Pending",
+    "evaluation_reason": "Protected board meeting",
+    "meeting": {
+      "event_id": "EVT019",
+      "subject": "Quarterly Board Review",
+      "organizer": "chairman@company.com",
+      "organizer_name": "Board Chairman",
+      "start_time": "2026-06-17T09:00:00",
+      "end_time": "2026-06-17T11:00:00",
+      "meeting_type": "BOARD",
+      "importance": "High",
+      "priority_score": 100,
+      "is_protected": true,
+      "requires_ceo": true
+    }
+  },
+
+  {
+    "test_case": "TC-020",
+    "description": "Agent Compatibility",
+    "invitation_id": "INV020",
+    "organizer_email": "system@company.com",
+    "source": "Microsoft Outlook",
+    "meeting": {
+      "subject": "Agent Processing Test",
+      "organizer": "system@company.com",
+      "start_time": "2026-06-18T09:00:00",
+      "end_time": "2026-06-18T10:00:00"
+    }
+  }
+]

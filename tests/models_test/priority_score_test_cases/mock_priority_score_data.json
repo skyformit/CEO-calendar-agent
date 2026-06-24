@@ -1,0 +1,184 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "Valid Priority Score",
+    "meeting_id": "EVT001",
+    "score": 75,
+    "priority_level": "High",
+    "decision_reason": "Customer meeting"
+  },
+
+  {
+    "test_case": "TC-002",
+    "description": "Low Priority",
+    "meeting_id": "EVT002",
+    "score": 25,
+    "priority_level": "Low",
+    "decision_reason": "Vendor follow-up"
+  },
+
+  {
+    "test_case": "TC-003",
+    "description": "Medium Priority",
+    "meeting_id": "EVT003",
+    "score": 60,
+    "priority_level": "Medium",
+    "decision_reason": "Internal review"
+  },
+
+  {
+    "test_case": "TC-004",
+    "description": "High Priority",
+    "meeting_id": "EVT004",
+    "score": 85,
+    "priority_level": "High",
+    "decision_reason": "Customer escalation"
+  },
+
+  {
+    "test_case": "TC-005",
+    "description": "Critical Priority",
+    "meeting_id": "EVT005",
+    "score": 100,
+    "priority_level": "Critical",
+    "decision_reason": "Board meeting"
+  },
+
+  {
+    "test_case": "TC-006",
+    "description": "Scoring Factors",
+    "meeting_id": "EVT006",
+    "score": 95,
+    "priority_level": "Critical",
+    "decision_reason": "Board meeting",
+    "scoring_factors": [
+      {
+        "factor_name": "Board Meeting",
+        "score": 50,
+        "reason": "Strategic meeting"
+      },
+      {
+        "factor_name": "CEO Required",
+        "score": 45,
+        "reason": "Mandatory attendance"
+      }
+    ]
+  },
+
+  {
+    "test_case": "TC-010",
+    "description": "CEO Required",
+    "meeting_id": "EVT010",
+    "score": 90,
+    "priority_level": "Critical",
+    "decision_reason": "CEO attendance mandatory",
+    "requires_ceo": true
+  },
+
+  {
+    "test_case": "TC-011",
+    "description": "Protected Meeting",
+    "meeting_id": "EVT011",
+    "score": 95,
+    "priority_level": "Critical",
+    "decision_reason": "Protected recurring board meeting",
+    "is_protected": true
+  },
+
+  {
+    "test_case": "TC-012",
+    "description": "Conflict Detected",
+    "meeting_id": "EVT012",
+    "score": 70,
+    "priority_level": "High",
+    "decision_reason": "Conflict with lower priority meeting",
+    "has_conflict": true
+  },
+
+  {
+    "test_case": "TC-013",
+    "description": "Recommended Action",
+    "meeting_id": "EVT013",
+    "score": 80,
+    "priority_level": "High",
+    "decision_reason": "Accept recommendation",
+    "recommended_action": "Accept"
+  },
+
+  {
+    "test_case": "TC-014",
+    "description": "Confidence Score",
+    "meeting_id": "EVT014",
+    "score": 80,
+    "priority_level": "High",
+    "decision_reason": "Strong confidence",
+    "confidence_score": 0.95
+  },
+
+  {
+    "test_case": "TC-015",
+    "description": "Human Override",
+    "meeting_id": "EVT015",
+    "score": 40,
+    "priority_level": "Low",
+    "decision_reason": "Vendor meeting",
+    "overridden": true
+  },
+
+  {
+    "test_case": "TC-016",
+    "description": "Override Reason",
+    "meeting_id": "EVT016",
+    "score": 40,
+    "priority_level": "Low",
+    "decision_reason": "Vendor meeting",
+    "overridden": true,
+    "override_reason": "CEO requested attendance"
+  },
+
+  {
+    "test_case": "TC-017",
+    "description": "Engine Version",
+    "meeting_id": "EVT017",
+    "score": 75,
+    "priority_level": "High",
+    "decision_reason": "Standard scoring",
+    "scoring_engine_version": "1.0"
+  },
+
+  {
+    "test_case": "TC-018",
+    "description": "Audit Timestamp",
+    "meeting_id": "EVT018",
+    "score": 75,
+    "priority_level": "High",
+    "decision_reason": "Audit test"
+  },
+
+  {
+    "test_case": "TC-019",
+    "description": "Full Production Scenario",
+    "meeting_id": "EVT019",
+    "invitation_id": "INV019",
+    "score": 100,
+    "priority_level": "Critical",
+    "meeting_type": "BOARD",
+    "organizer_email": "chairman@company.com",
+    "requires_ceo": true,
+    "is_protected": true,
+    "recommended_action": "Accept",
+    "confidence_score": 1.0,
+    "decision_reason": "Protected board meeting",
+    "scoring_engine_version": "1.0"
+  },
+
+  {
+    "test_case": "TC-020",
+    "description": "Decision Engine Compatibility",
+    "meeting_id": "EVT020",
+    "score": 85,
+    "priority_level": "High",
+    "decision_reason": "Ready for Decision Service",
+    "recommended_action": "Accept"
+  }
+]

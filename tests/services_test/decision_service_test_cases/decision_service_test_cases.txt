@@ -1,0 +1,54 @@
+================================================================================
+DECISION SERVICE TEST CASES
+================================================================================
+
+TC-001  Protected Meeting
+TC-002  Protected + Conflict
+TC-003  Protected + CEO Required
+TC-004  Protected + Critical Priority
+
+TC-005  CEO Required + High Priority
+TC-006  CEO Required + Medium Priority
+TC-007  CEO Required + Low Priority
+TC-008  CEO Required + Conflict
+
+TC-009  Score 0
+TC-010  Score 25
+TC-011  Score 49
+TC-012  Score 50
+TC-013  Score 74
+TC-014  Score 75
+TC-015  Score 100
+
+TC-016  Conflict + Low Priority
+TC-017  Conflict + Medium Priority
+TC-018  Conflict + High Priority
+TC-019  Conflict + Critical Priority
+TC-020  Conflict + Protected
+TC-021  Conflict + CEO Required
+
+TC-022  Board Meeting
+TC-023  Leadership Meeting
+TC-024  Customer Meeting
+TC-025  Vendor Meeting
+TC-026  Internal Meeting
+
+TC-027  Board + Protected
+TC-028  Board + CEO Required
+TC-029  Customer + External Attendees
+TC-030  Full Production Scenario
+
+TC-031  Unknown Meeting Type
+TC-032  Missing Meeting ID
+TC-033  Missing Invitation ID
+TC-034  Null Conflict Result
+TC-035  Boundary Confidence Scenario
+
+================================================================================
+Expected Decisions
+================================================================================
+
+Accept
+Tentative
+Decline
+Review

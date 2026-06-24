@@ -1,0 +1,194 @@
+[
+  {
+    "id": "event_1",
+    "subject": "Standard meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [{"emailAddress": {"address": "cto@example.com", "name": "CTO"}}],
+    "start": {"dateTime": "2026-06-15T10:00:00.0000000", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-15T11:00:00.0000000", "timeZone": "UTC"},
+    "location": {"displayName": "Room A"}
+  },
+  {
+    "id": "event_2",
+    "subject": "Teams meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [{"emailAddress": {"address": "cto@example.com", "name": "CTO"}}],
+    "start": {"dateTime": "2026-06-15T11:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-15T12:00:00Z", "timeZone": "UTC"},
+    "isOnlineMeeting": true,
+    "onlineMeeting": {"joinUrl": "https://teams.microsoft.com/l/meetup-join/123"}
+  },
+  {
+    "id": "event_3",
+    "subject": "External vendor meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [{"emailAddress": {"address": "vendor@external.com", "name": "Vendor"}}],
+    "start": {"dateTime": "2026-06-15T13:00:00.0000000", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-15T14:00:00.0000000", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_4",
+    "subject": "Board meeting",
+    "organizer": {"emailAddress": {"address": "chairman@example.com", "name": "Chairman"}},
+    "attendees": [{"emailAddress": {"address": "ceo@example.com", "name": "CEO"}}],
+    "start": {"dateTime": "2026-06-16T09:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-16T12:00:00Z", "timeZone": "UTC"},
+    "responseStatus": {"response": "accepted"}
+  },
+  {
+    "id": "event_5",
+    "subject": "Recurring meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-17T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-17T11:00:00Z", "timeZone": "UTC"},
+    "type": "occurrence"
+  },
+  {
+    "id": "event_6",
+    "subject": "Series master meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-18T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-18T11:00:00Z", "timeZone": "UTC"},
+    "type": "seriesMaster"
+  },
+  {
+    "id": "event_7",
+    "subject": "Occurrence meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-19T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-19T11:00:00Z", "timeZone": "UTC"},
+    "type": "occurrence"
+  },
+  {
+    "id": "event_8",
+    "subject": "Cancelled meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-20T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-20T11:00:00Z", "timeZone": "UTC"},
+    "isCancelled": true
+  },
+  {
+    "id": "event_9",
+    "subject": "Draft meeting",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-21T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-21T11:00:00Z", "timeZone": "UTC"},
+    "isDraft": true
+  },
+  {
+    "id": "event_10",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-22T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-22T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_11",
+    "subject": "Meeting without location",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-23T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-23T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_12",
+    "subject": "Meeting without attendees",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "start": {"dateTime": "2026-06-24T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-24T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_13",
+    "subject": "Meeting with 20 attendees",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [
+      {"emailAddress": {"address": "p1@example.com"}},
+      {"emailAddress": {"address": "p2@example.com"}},
+      {"emailAddress": {"address": "p3@example.com"}},
+      {"emailAddress": {"address": "p4@example.com"}},
+      {"emailAddress": {"address": "p5@example.com"}},
+      {"emailAddress": {"address": "p6@example.com"}},
+      {"emailAddress": {"address": "p7@example.com"}},
+      {"emailAddress": {"address": "p8@example.com"}},
+      {"emailAddress": {"address": "p9@example.com"}},
+      {"emailAddress": {"address": "p10@example.com"}},
+      {"emailAddress": {"address": "p11@example.com"}},
+      {"emailAddress": {"address": "p12@example.com"}},
+      {"emailAddress": {"address": "p13@example.com"}},
+      {"emailAddress": {"address": "p14@example.com"}},
+      {"emailAddress": {"address": "p15@example.com"}},
+      {"emailAddress": {"address": "p16@example.com"}},
+      {"emailAddress": {"address": "p17@example.com"}},
+      {"emailAddress": {"address": "p18@example.com"}},
+      {"emailAddress": {"address": "p19@example.com"}},
+      {"emailAddress": {"address": "p20@example.com"}}
+    ],
+    "start": {"dateTime": "2026-06-25T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-25T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_14",
+    "subject": "Meeting with external attendees",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [{"emailAddress": {"address": "vendor@external.com"}}],
+    "start": {"dateTime": "2026-06-26T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-26T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_15",
+    "subject": "Meeting with mixed attendees",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [
+      {"emailAddress": {"address": "internal1@example.com"}},
+      {"emailAddress": {"address": "vendor@external.com"}}
+    ],
+    "start": {"dateTime": "2026-06-27T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-27T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_16",
+    "subject": "Meeting missing organizer",
+    "attendees": [{"emailAddress": {"address": "somebody@example.com"}}],
+    "start": {"dateTime": "2026-06-28T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-06-28T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_17",
+    "subject": "Meeting missing start time",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "end": {"dateTime": "2026-06-29T11:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_18",
+    "subject": "Meeting missing end time",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-06-30T10:00:00Z", "timeZone": "UTC"}
+  },
+  {
+    "id": "event_19",
+    "subject": "Meeting with onlineMeetingUrl",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-07-01T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-07-01T11:00:00Z", "timeZone": "UTC"},
+    "isOnlineMeeting": true,
+    "onlineMeetingUrl": "https://teams.microsoft.com/l/meetup-join/456"
+  },
+  {
+    "id": "event_20",
+    "subject": "Meeting with onlineMeeting.joinUrl",
+    "organizer": {"emailAddress": {"address": "ceo@example.com", "name": "CEO"}},
+    "attendees": [],
+    "start": {"dateTime": "2026-07-02T10:00:00Z", "timeZone": "UTC"},
+    "end": {"dateTime": "2026-07-02T11:00:00Z", "timeZone": "UTC"},
+    "isOnlineMeeting": true,
+    "onlineMeeting": {"joinUrl": "https://teams.microsoft.com/l/meetup-join/789"}
+  }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "test_case": "TC-001",
+        "description": "Standard Board Meeting",
+        "meeting_type": "BOARD",
+        "requires_ceo": false,
+        "is_protected": false,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-002",
+        "description": "Protected Board Meeting",
+        "meeting_type": "BOARD",
+        "requires_ceo": false,
+        "is_protected": true,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-003",
+        "description": "CEO Required Customer Meeting",
+        "meeting_type": "CUSTOMER",
+        "requires_ceo": true,
+        "is_protected": false,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-004",
+        "description": "Customer Meeting With Conflict",
+        "meeting_type": "CUSTOMER",
+        "requires_ceo": false,
+        "is_protected": false,
+        "has_conflict": true
+    },
+    {
+        "test_case": "TC-005",
+        "description": "Protected CEO Board Meeting",
+        "meeting_type": "BOARD",
+        "requires_ceo": true,
+        "is_protected": true,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-006",
+        "description": "Leadership Meeting",
+        "meeting_type": "LEADERSHIP",
+        "requires_ceo": false,
+        "is_protected": false,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-007",
+        "description": "Leadership Meeting With Conflict",
+        "meeting_type": "LEADERSHIP",
+        "requires_ceo": false,
+        "is_protected": false,
+        "has_conflict": true
+    },
+    {
+        "test_case": "TC-008",
+        "description": "Vendor Meeting",
+        "meeting_type": "VENDOR",
+        "requires_ceo": false,
+        "is_protected": false,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-009",
+        "description": "Internal Meeting",
+        "meeting_type": "INTERNAL",
+        "requires_ceo": false,
+        "is_protected": false,
+        "has_conflict": false
+    },
+    {
+        "test_case": "TC-010",
+        "description": "Full Production Scenario",
+        "meeting_type": "BOARD",
+        "requires_ceo": true,
+        "is_protected": true,
+        "has_conflict": true
+    }
+]

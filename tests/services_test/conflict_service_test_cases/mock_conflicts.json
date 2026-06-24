@@ -1,0 +1,121 @@
+[
+  {
+    "test_case": "TC-001",
+    "description": "No Conflict",
+    "expected_conflict": false
+  },
+
+  {
+    "test_case": "TC-002",
+    "description": "Exact Time Overlap",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-003",
+    "description": "Partial Overlap",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-004",
+    "description": "Full Overlap",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-005",
+    "description": "Adjacent Meetings",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-006",
+    "description": "Multiple Conflicts",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-007",
+    "description": "Protected Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-008",
+    "description": "CEO Mandatory Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-009",
+    "description": "Recurring Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-010",
+    "description": "Board Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-011",
+    "description": "Leadership Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-012",
+    "description": "Customer Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-013",
+    "description": "Vendor Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-014",
+    "description": "Internal Meeting Conflict",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-015",
+    "description": "Overlap Duration Calculation",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-016",
+    "description": "Conflict Count",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-017",
+    "description": "Calendar Wide Analysis",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-018",
+    "description": "Multiple Day Schedule",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-019",
+    "description": "Empty Calendar",
+    "expected_conflict": true
+  },
+
+  {
+    "test_case": "TC-020",
+    "description": "Full Production Scenario",
+    "expected_conflict": true
+  }
+]
